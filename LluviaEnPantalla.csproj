@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>LluviaEnPantalla</AssemblyName>
+    <Version>1.0.0</Version>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <!-- Carpeta raíz de tu SPT 5.0. También: dotnet build -p:SPTPath=/ruta/a/SPT -->
+    <SPTPath Condition="'$(SPTPath)'==''">C:\SPT5</SPTPath>
+    <Bep>$(SPTPath)\BepInEx</Bep>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(Bep)\core\BepInEx.Core.dll" Private="false" />
+    <Reference Include="$(Bep)\core\BepInEx.Unity.IL2CPP.dll" Private="false" />
+    <Reference Include="$(Bep)\core\Il2CppInterop.Runtime.dll" Private="false" />
+    <Reference Include="$(Bep)\core\0Harmony.dll" Private="false" />
+    <Reference Include="$(Bep)\plugins\sptushonka\SPTushonka.Common.dll" Private="false" />
+    <Reference Include="$(Bep)\plugins\sptushonka\SPTushonka.Reflection.dll" Private="false" />
+    <Reference Include="$(Bep)\interop\*.dll" Private="false" />
+  </ItemGroup>
+</Project>
